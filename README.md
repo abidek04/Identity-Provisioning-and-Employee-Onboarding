@@ -1,4 +1,4 @@
-# Identity-Provisioning-and-Employee-Onboarding
+
 # Enterprise Identity Provisioning and Employee Onboarding
 
 ## 1. Project Overview
@@ -111,4 +111,133 @@ flowchart TD
 - Assigned appropriate endpoint management permissions.
 - Restricted unauthorized patch deployment and remediation activities.
 - Validated effective access permissions.
+
+## 6. Role-Based Access Control
+
+Access was determined using the Halisans Enterprise RBAC and Entitlement Matrix.
+
+| Access Principle | Implementation |
+|---|---|
+| Least Privilege | Assigned only permissions required for job responsibilities |
+| Need-to-Know | Restricted access to authorized information |
+| Segregation of Duties | Prevented conflicting responsibilities |
+| Access Authorization | Verified approval before provisioning |
+| Secure Authentication | Enforced applicable authentication requirements |
+| Accountability | Maintained traceable provisioning records |
+
+## 7. Security Control Mapping
+
+| Framework | Control | Description |
+|---|---|---|
+| ISO 27001:2022 | A.5.15 | Access control |
+| ISO 27001:2022 | A.5.16 | Identity management |
+| ISO 27001:2022 | A.5.17 | Authentication information |
+| ISO 27001:2022 | A.5.18 | Access rights |
+| ISO 27001:2022 | A.8.2 | Privileged access rights |
+| ISO 27001:2022 | A.8.5 | Secure authentication |
+| NIST SP 800-53 | AC-2 | Account management |
+| NIST SP 800-53 | AC-3 | Access enforcement |
+| NIST SP 800-53 | AC-6 | Least privilege |
+| NIST SP 800-53 | IA-2 | Identification and authentication |
+
+## 8. Access Validation
+
+The following validation activities were performed before closing onboarding requests:
+
+- Verified successful account creation.
+- Confirmed successful user authentication.
+- Verified assigned roles against the entitlement matrix.
+- Confirmed MFA compliance where applicable.
+- Verified access to authorized applications.
+- Confirmed restrictions on unauthorized functions.
+- Documented provisioning exceptions and outstanding issues.
+
+## 9. Project Deliverables
+
+| Deliverable | Description |
+|---|---|
+| Identity Provisioning Register | Record of provisioned employee identities |
+| RBAC and Entitlement Matrix | Approved roles and access permissions |
+| Jira Onboarding Tickets | Request, authorization and completion records |
+| Access Validation Checklist | Verification of assigned permissions |
+| Provisioning Evidence | Screenshots and supporting records |
+| Onboarding Completion Report | Summary of completed and outstanding requests |
+
+## 10. Project Evidence
+
+### Jira Onboarding Request
+
+![Jira Onboarding](evidence/jira-onboarding.png)
+
+### Zoho Email Provisioning
+
+![Zoho Mail](evidence/zoho-provisioning.png)
+
+### Microsoft Entra ID Provisioning
+
+![Entra ID](evidence/entra-provisioning.png)
+
+### Microsoft Defender Access Assignment
+
+![Defender](evidence/defender-access.png)
+
+### Microsoft Sentinel Access Assignment
+
+![Sentinel](evidence/sentinel-access.png)
+
+### Qualys User Provisioning
+
+![Qualys](evidence/qualys-provisioning.png)
+
+### Action1 User Provisioning
+
+![Action1](evidence/action1-provisioning.png)
+
+## 11. Repository Structure
+
+```text
+enterprise-iam-onboarding/
+│
+├── README.md
+│
+├── documentation/
+│   ├── Identity-Provisioning-Register.xlsx
+│   ├── RBAC-Entitlement-Matrix.xlsx
+│   ├── Access-Validation-Checklist.xlsx
+│   └── Onboarding-Completion-Report.pdf
+│
+└── evidence/
+    ├── jira-onboarding.png
+    ├── zoho-provisioning.png
+    ├── entra-provisioning.png
+    ├── defender-access.png
+    ├── sentinel-access.png
+    ├── qualys-provisioning.png
+    └── action1-provisioning.png
+```
+
+## 12. Skills Demonstrated
+
+- Identity Lifecycle Management
+- Joiner-Mover-Leaver (JML) Management — Joiner Phase
+- User Account Provisioning
+- Role-Based Access Control (RBAC)
+- Microsoft Entra ID Administration
+- Enterprise Application Access Management
+- Multi-Factor Authentication
+- IT Service Management (ITSM)
+- Access Control Validation
+- Security Control Mapping
+- SLA Management
+- Technical Documentation
+
+## 13. Conclusion
+
+This project demonstrates the implementation of enterprise identity provisioning and access management across multiple security and business applications.
+
+The onboarding process supports secure and authorized access to organizational resources while maintaining accountability, traceability and alignment with established security controls.
+
+## 14. Confidentiality
+
+All publicly shared evidence has been sanitized to protect employee information, organizational data, credentials and sensitive system configurations.
 
