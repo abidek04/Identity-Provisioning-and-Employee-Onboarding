@@ -183,7 +183,7 @@ The following validation activities were performed before closing onboarding req
 
 ### Microsoft Sentinel Access Assignment
 
-![Sentinel](evidence/sentinel-access.png)
+![Sentinel](https://github.com/abidek04/Identity-Provisioning-and-Employee-Onboarding/blob/main/Project%20Evidence/Microsoft%20Sentinel%20Provisioning.webp)
 
 ### Qualys User Provisioning
 
