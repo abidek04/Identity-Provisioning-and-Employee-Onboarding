@@ -171,7 +171,7 @@ The following validation activities were performed before closing onboarding req
 
 ### Zoho Email Provisioning
 
-![Zoho Mail](evidence/zoho-provisioning.png)
+![Zoho Mail](https://github.com/abidek04/Identity-Provisioning-and-Employee-Onboarding/blob/main/Project%20Evidence/Zoho%20Mail%20Provisioning.webp)
 
 ### Microsoft Entra ID Provisioning
 
