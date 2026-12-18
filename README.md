@@ -191,7 +191,7 @@ The following validation activities were performed before closing onboarding req
 
 ### Action1 User Provisioning
 
-![Action1](evidence/action1-provisioning.png)
+![Action1](https://github.com/abidek04/Identity-Provisioning-and-Employee-Onboarding/blob/main/Project%20Evidence/Action%201%20Provisioning.webp)
 
 ## 11. Repository Structure
 
