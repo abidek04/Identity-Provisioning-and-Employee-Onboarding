@@ -179,7 +179,7 @@ The following validation activities were performed before closing onboarding req
 
 ### Microsoft Defender Access Assignment
 
-![Defender](evidence/defender-access.png)
+![https://github.com/abidek04/Identity-Provisioning-and-Employee-Onboarding/blob/main/Project%20Evidence/Defender%20Provisioning.webp)
 
 ### Microsoft Sentinel Access Assignment
 
